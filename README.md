@@ -1,8 +1,8 @@
 # IKEA Gifting Customer Analytics
 
-*A data analytics portfolio project using SQL, Python and Power BI*
+*A data analytics portfolio project using MS-Excel, SQL, Python and Power BI*
 
-**Author:** Ankit Dutta
+**Author:** **Ankit Dutta**
 
 > Independent portfolio project, not affiliated with or endorsed by IKEA. "IKEA Gifting" is a fictional business name applied to public data from a UK online gift retailer. The figures do not describe IKEA's performance.
 
@@ -50,7 +50,7 @@ Without knowing which customers bring the most revenue or which are slipping awa
 - **Size:** 1,067,371 rows, December 2009 to December 2011
 - **Main fields:** invoice, product, quantity, date, price, customer ID and country
 
-Data files are not included in this repository. Download the original from the link above.
+**Original raw Data files are not included in this repository. It can be downloaded from the link above.**
 
 ## Tools
 
@@ -84,13 +84,15 @@ Data files are not included in this repository. Download the original from the l
 ## Repository Structure
 
 ```
-sql/           ikea_queries.sql
-python/        rfm_segmentation.ipynb
-powerBI/       ikea_dashboard.pbix
-dashboard/     ikea_dashboard.pdf
-screenshots/   dashboard images
-               IKEA Gifting BRD.pdf
-               README.md
+Cleaned data/        RetailCleaned.zip
+RFM segmented data/  EcommerceDashboardData1.xlsx
+sql/                 ikea_queries.sql
+python/              rfm_segmentation.ipynb
+powerBI/             ikea_dashboard.pbix
+dashboard as PDF/    ikea_dashboard.pdf
+screenshots/         dashboard images
+                     IKEA Gifting BRD.pdf
+                     README.md
 ```
 
 ## How to Reproduce
